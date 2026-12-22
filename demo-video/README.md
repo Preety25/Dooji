@@ -1,9 +1,9 @@
 # Product Demo
 
-An end-to-end walkthrough of Dooji, showcasing the journey from a hand-drawn doodle to an AI-generated digital sticker.
+An end-to-end walkthrough of Dooji, an AI-powered creative tool that transforms hand-drawn doodles into expressive digital stickers.
 
-The demo highlights the core user experience, interaction design, AI-powered transformation, and functional MVP developed through an AI-integrated design and development workflow.
+The demo showcases the core user journey, interactive drawing experience, AI-powered transformation, and functional prototype built through an AI-integrated design and development workflow.
 
-## Watch the Demo
+## Product Walkthrough
 
-[Download the product walkthrough (MP4, 20.2 MB)](https://github.com/Preety25/Dooji/raw/refs/heads/product/mvp/demo-video/dooji-product-demo-video.mp4)
+[Download the product demo (MP4 · 20.2 MB)](https://github.com/Preety25/Dooji/raw/refs/heads/product/mvp/demo-video/dooji-product-demo-video.mp4)
