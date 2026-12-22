@@ -6,4 +6,4 @@ The demo highlights the core user experience, interaction design, AI-powered tra
 
 ## Watch the Demo
 
-[Watch the product walkthrough](./dooji-product-demo-video.mp4)
+[Download the product walkthrough (MP4, 20.2 MB)](https://github.com/Preety25/Dooji/raw/refs/heads/product/mvp/demo-video/dooji-product-demo-video.mp4)
